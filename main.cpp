@@ -49,11 +49,31 @@ void sum_range() {
     (void)acc;
 }
 
+void sum_evens() {
+    int values[5] = {2, 4, 6, 8, 10};
+    int acc = 0;
+    for (int i = 0; i < 5; ++i) acc += values[i];
+    (void)acc;
+}
+
+void text_contains() {
+    std::string text = "hidden harbor";
+    std::string part = "harbor";
+    bool found = false;
+    for (std::size_t i = 0; i + part.size() <= text.size(); ++i) {
+        bool match = true;
+        for (std::size_t j = 0; j < part.size(); ++j) {
+            if (text[i + j] != part[j]) { match = false; break; }
+        }
+        if (match) { found = true; break; }
+    }
+    (void)found;
+}
+
 extern "C" int verdant_ripple();
-extern "C" void clever_kite();
-extern "C" void silver_cove();
-extern "C" void verdant_quartz();
-extern "C" void brisk_summit();
+extern "C" void gentle_hollow();
+extern "C" void vivid_willow();
+extern "C" void lucid_orbit();
 
 int main() {
     xor_checksum();
@@ -62,9 +82,10 @@ int main() {
     midpoint_value();
     is_palindrome();
     sum_range();
-    clever_kite();
-    silver_cove();
-    verdant_quartz();
-    brisk_summit();
+    sum_evens();
+    text_contains();
+    gentle_hollow();
+    vivid_willow();
+    lucid_orbit();
     return verdant_ripple();
 }
