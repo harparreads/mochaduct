@@ -34,18 +34,37 @@ void midpoint_value() {
     (void)mid;
 }
 
+void is_palindrome() {
+    std::string text = "level";
+    bool palindrome = true;
+    for (std::size_t i = 0; i < text.size() / 2; ++i) {
+        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
+    }
+    (void)palindrome;
+}
+
+void sum_range() {
+    int acc = 0;
+    for (int i = 10; i <= 20; ++i) acc += i;
+    (void)acc;
+}
+
 extern "C" int verdant_ripple();
-extern void bright_boulder();
-extern void vivid_quartz();
-extern void cedar_canyon();
+extern "C" void clever_kite();
+extern "C" void silver_cove();
+extern "C" void verdant_quartz();
+extern "C" void brisk_summit();
 
 int main() {
     xor_checksum();
     sort_small();
     power_of_two();
     midpoint_value();
-    bright_boulder();
-    vivid_quartz();
-    cedar_canyon();
+    is_palindrome();
+    sum_range();
+    clever_kite();
+    silver_cove();
+    verdant_quartz();
+    brisk_summit();
     return verdant_ripple();
 }
